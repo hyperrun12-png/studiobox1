@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a StudioBox account with Google or a secure email sign-in link.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#141712">
+  <title>Create an Account | StudioBox</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudioBox">
+  <meta property="og:title" content="Create an Account | StudioBox">
+  <meta property="og:description" content="Create a StudioBox account with Google or a secure email sign-in link.">
+  <meta name="twitter:card" content="summary">
+  <script src="site-config.js" defer></script>
+  <script src="seo.js" defer></script>
+  <script type="module" src="firebase-auth.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tool-pages.css">
+  <link rel="stylesheet" href="auth-pages.css">
+  <link rel="canonical" href="https://studiobox.in/signup.html">
+</head>
+<body>
+  <main class="login-layout">
+    <section class="brand-panel" aria-labelledby="brandHeadline">
+      <a class="login-brand" href="index.html" aria-label="StudioBox home"><span class="login-brand-mark">S</span><span>StudioBox</span></a>
+      <div class="brand-content">
+        <span class="brand-kicker">JOIN STUDIOBOX FOR FREE</span>
+        <h1 id="brandHeadline">Create your all-in-one creator workspace</h1>
+        <p class="brand-intro">All StudioBox tools remain free forever. Create an optional account to sync favorites and save custom tool presets.</p>
+        <ul class="benefit-list">
+          <li><span class="benefit-check" aria-hidden="true">✓</span> Sync favorite tools across devices</li>
+          <li><span class="benefit-check" aria-hidden="true">✓</span> 100% browser-side file privacy</li>
+          <li><span class="benefit-check" aria-hidden="true">✓</span> Free offline Android app access</li>
+        </ul>
+        <div class="workspace-preview" aria-label="Preview of the StudioBox workspace">
+          <div class="preview-top"><span class="preview-title"><span class="preview-mark">S</span> Your workspace</span><span class="preview-status">● ALL SYSTEMS READY</span></div>
+          <div class="preview-cards" aria-hidden="true">
+            <div class="preview-card"><span class="preview-card-icon">▤</span><span class="preview-card-line"></span><span class="preview-card-line short"></span></div>
+            <div class="preview-card"><span class="preview-card-icon">✦</span><span class="preview-card-line"></span><span class="preview-card-line short"></span></div>
+            <div class="preview-card"><span class="preview-card-icon">◈</span><span class="preview-card-line"></span><span class="preview-card-line short"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="auth-panel" aria-labelledby="signupTitle">
+      <div class="auth-wrap">
+        <a class="back-link" href="index.html">← Back to StudioBox</a>
+        <h2 class="auth-heading" id="signupTitle">Create an account</h2>
+        <p class="auth-description">Get started in seconds with a secure email sign-in link. No password needed.</p>
+        <button class="google-button" type="button" data-google-signin><span class="google-g" aria-hidden="true">G</span>Continue with Google</button>
+        <div class="divider">OR SIGN UP WITH EMAIL</div>
+        <div class="auth-card">
+          <form data-auth-form data-auth-mode="signup">
+            <div class="field"><label for="authName">Full name</label><input class="input" name="fullName" id="authName" type="text" autocomplete="name" placeholder="Your name" required></div>
+            <div class="field"><label for="authIdentifier">Email address</label><input class="input" name="identifier" id="authIdentifier" type="email" autocomplete="email" placeholder="name@example.com" required></div>
+            <label class="terms-row"><input class="terms-checkbox" type="checkbox" name="acceptTerms" required><span>I agree to the <a href="terms.html">Terms of Service</a> and have read the <a href="privacy-policy.html">Privacy Policy</a>.</span></label>
+            <button class="button" type="button" data-send-otp>Email me a sign-in link</button>
+            <p class="email-link-note">We'll send a secure sign-in link to your inbox.</p>
+            <p data-auth-message class="tool-status" aria-live="polite"></p>
+          </form>
+        </div>
+        <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" aria-label="Legal information"><a href="about.html">About</a> ? <a href="contact.html">Contact</a> ? <a href="privacy-policy.html">Privacy Policy</a> ? <a href="terms.html">Terms</a> ? <a href="disclaimer.html">Disclaimer</a></footer>
+</body>
+</html>

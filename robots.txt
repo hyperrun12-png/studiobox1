@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studiobox.in/sitemap.xml

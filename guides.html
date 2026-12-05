@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practical StudioBox guides for exam forms, PDFs, creators, image editing, scanning, OCR, and mockup design.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudioBox">
+  <meta property="og:title" content="StudioBox Guides | Practical Photo, PDF & Creator Tutorials">
+  <meta property="og:description" content="Step-by-step tutorials for exam documents, PDFs, image editing, and creator workflows.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f4f7f2">
+  <title>StudioBox Guides | Photo, PDF, Exam & Creator Tutorials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tool-pages.css">
+  <script src="site-config.js" defer></script>
+  <script src="seo.js" defer></script>
+  <link rel="canonical" href="https://studiobox.in/guides.html">
+  <style>
+    .guide-controls { display: grid; gap: 14px; margin: 24px 0; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+    .guide-search { width: 100%; min-height: 46px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); color: var(--ink); font: inherit; }
+    .guide-search:focus-visible, .guide-filter:focus-visible { outline: 3px solid #6b9420; outline-offset: 2px; }
+    .guide-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .guide-filter { min-height: 38px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); font: 600 13px var(--display); cursor: pointer; }
+    .guide-filter[aria-pressed="true"] { border-color: #9acb38; background: #eaf8cc; }
+    .guide-results { min-height: 1.5em; margin: 0; color: var(--muted); font-size: 14px; }
+    .guide-article { display: grid; gap: 14px; margin: 22px 0; padding: clamp(18px, 4vw, 28px); border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+    .guide-article[hidden] { display: none; }
+    .guide-article h2 { margin: 0; font-size: clamp(22px, 4vw, 28px); }
+    .guide-article h3 { margin: 8px 0 0; font: 600 18px/1.3 var(--display); }
+    .guide-article p, .guide-article ol, .guide-article ul { margin: 0; }
+    .guide-category { color: #55751f; font: 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+    .guide-table-wrap { overflow-x: auto; }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .guide-table caption { padding: 0 0 8px; color: var(--muted); text-align: left; }
+    .guide-table th, .guide-table td { min-width: 130px; padding: 9px 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .guide-table th { background: #f7fbf5; font-family: var(--display); }
+    .guide-note { padding: 13px 15px; border-left: 4px solid #9acb38; border-radius: 8px; background: #f7fbf1; }
+    .guide-faq { display: grid; gap: 8px; }
+    .guide-faq details { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; }
+    .guide-faq summary { cursor: pointer; font: 600 14px var(--display); }
+    .guide-faq details p { margin-top: 8px; }
+    .guide-cta { justify-self: start; background: #16834b; color: #fff; }
+    .guide-cta:hover { background: #116c3e; filter: none; }
+    .guide-empty { margin: 20px 0; padding: 20px; border: 1px dashed #9baa9c; border-radius: 12px; color: var(--muted); text-align: center; }
+    .guide-empty[hidden] { display: none; }
+    @media (max-width: 560px) { .guide-controls { padding: 14px; } .guide-filters { gap: 7px; } .guide-filter { padding: 7px 10px; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>StudioBox</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="tools/index.html">All tools</a><a href="guides.html" aria-current="page">Guides</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="content">
+    <span class="eyebrow">StudioBox Guides</span>
+    <h1>Helpful guides for everyday tools</h1>
+    <p class="intro">Practical, careful walkthroughs for exam forms, PDFs, image editing, and creator projects. Exam specifications vary by official notification; verify the current notice and check every tool output before submitting or publishing.</p>
+
+    <section class="guide-controls" aria-label="Find a guide">
+      <label for="guide-search"><strong>Search the guides</strong></label>
+      <input class="guide-search" id="guide-search" type="search" placeholder="Try “photo size”, “PDF”, or “thumbnail”" autocomplete="off">
+      <div class="guide-filters" role="group" aria-label="Filter guides by category">
+        <button class="guide-filter" type="button" data-category="all" aria-pressed="true">All guides</button>
+        <button class="guide-filter" type="button" data-category="Govt Exams" aria-pressed="false">Govt Exams</button>
+        <button class="guide-filter" type="button" data-category="PDF &amp; Docs" aria-pressed="false">PDF &amp; Docs</button>
+        <button class="guide-filter" type="button" data-category="Creator &amp; YouTube" aria-pressed="false">Creator &amp; YouTube</button>
+        <button class="guide-filter" type="button" data-category="Image Editing" aria-pressed="false">Image Editing</button>
+      </div>
+      <p class="guide-results" id="guide-results" role="status" aria-live="polite">Showing all 8 guides.</p>
+    </section>
+
+    <article class="guide-article" data-category="Govt Exams">
+      <span class="guide-category">Govt Exams</span>
+      <h2>Resize a photo and signature for an Indian exam form</h2>
+      <p>Online recruitment and admission forms often ask for a candidate photograph and a signature as separate uploads. The exact pixel dimensions, file type, file-size range, background, and signature placement depend on the exam and can change between notices. Treat any preset as a convenience, never as the authority. Start with the latest official notification or application instructions, and keep an untouched copy of each original image.</p>
+      <h3>Prepare the source files</h3>
+      <p>Choose a recent, clear portrait with even light and a plain background if the notice requests one. Avoid screenshots, filters, heavy retouching, or a photo that has already been compressed repeatedly. For the signature, write naturally in dark ink on clean, unlined paper and photograph or scan it without shadows. Crop only empty margins; do not trim strokes or alter the appearance in a way that could make the mark misleading.</p>
+      <h3>Step-by-step workflow</h3>
+      <ol>
+        <li>Open the current application notice and record each image's accepted format, dimensions or aspect ratio, maximum and minimum size, and any background rules. Note whether photo and signature must be uploaded separately.</li>
+        <li>Open the photo-and-signature resizer and select the correct source image. If the tool offers an exam preset, compare its values with the notice before relying on it; edit the settings when they differ.</li>
+        <li>Choose a crop that keeps the full face visible and follows any framing instructions. For a signature, include the complete mark while trimming excess blank space without cutting into the ink.</li>
+        <li>Export using a permitted format and adjust quality or dimensions gradually if the file is over the stated limit. Avoid shrinking so far that facial details or signature lines become unclear.</li>
+        <li>Open the downloaded files and inspect them at normal size. Confirm the displayed dimensions and file size, then compare them with the current portal rules before upload.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>What to verify before accepting an output</caption>
+        <thead><tr><th scope="col">Check</th><th scope="col">What to compare</th><th scope="col">Why it matters</th></tr></thead>
+        <tbody><tr><th scope="row">Image dimensions</th><td>Notice values or required ratio</td><td>Correct size alone does not ensure the right framing.</td></tr><tr><th scope="row">File weight</th><td>Both lower and upper limits</td><td>Some portals reject files that are too small as well as too large.</td></tr><tr><th scope="row">Appearance</th><td>Face, background, signature clarity</td><td>Compression can blur fine detail or introduce artifacts.</td></tr><tr><th scope="row">File type</th><td>Accepted extension and encoding</td><td>A renamed file is not necessarily converted to that format.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Important:</strong> Exam specifications vary by official notification and portal. A tool preset or successful download is not proof of eligibility. Re-check the current notice, upload preview, and final portal confirmation; retain your originals in case you need to make a corrected copy.</p>
+      <h3>Common snags and a careful fix</h3>
+      <p>If a file is still too large, first remove unnecessary borders and choose a suitable output format; then lower quality in small increments and compare sharpness. If it is under a minimum size, do not add meaningless data or upscale blindly. Revisit the source and export settings. If a form preview stretches the image, start again with the correct aspect ratio instead of compensating with distortion. Use a private device and avoid uploading identity images to a public computer; delete local working copies when you no longer need them.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Can I use the same photo preset for every exam?</summary><p>No. Notices and portals can specify different dimensions, file limits, backgrounds, and image dates. Compare the preset with the instructions for the exact recruitment or examination before exporting.</p></details>
+        <details><summary>Should I enlarge a small or blurry signature?</summary><p>Enlarging cannot restore missing detail. Use a fresh, sharp scan or photograph, then crop and resize that source to the current requirements.</p></details>
+        <details><summary>Does a file within the size limit guarantee acceptance?</summary><p>No. File size is only one check. The portal may also validate format, dimensions, image quality, date, and visual content, so inspect its preview and follow the current notice.</p></details>
+      </div>
+      <a class="button guide-cta" href="tools/student-photo-signature-resizer/index.html">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="PDF &amp; Docs">
+      <span class="guide-category">PDF &amp; Docs</span>
+      <h2>Compress and merge PDFs on your phone</h2>
+      <p>A phone is often enough to prepare a smaller, orderly PDF for an application or to share several related pages as one file. Compression and merging solve different problems: compression may reduce storage or upload time, while merging changes the order and container of pages. Neither operation checks whether a receiving portal accepts the result. Keep the originals and use a copy when the pages contain personal, financial, or academic information.</p>
+      <h3>Set up a reliable mobile workflow</h3>
+      <p>Before opening a tool, collect the final PDFs in one easy-to-find folder and give them descriptive names. Make sure each opens correctly and that pages are upright. If a form has a required page order, write down the sequence. A browser-based workflow may process files locally when the tool supports it, but browser memory, battery, and available storage still matter on a phone. Close unrelated tabs if the device struggles with larger files.</p>
+      <h3>Step-by-step: merge, then compress if needed</h3>
+      <ol>
+        <li>Check the destination instructions for accepted file type, page count, file-size limit, and naming rules. Record the current limit rather than assuming a common value applies.</li>
+        <li>Open the PDF merger and select the source files. Add them in a deliberate order, then use the tool's move controls to arrange pages or documents as the reader should see them.</li>
+        <li>Preview the merged sequence. Check the first and last pages as well as transitions between files; a correct filename order does not always mean the page order is correct.</li>
+        <li>Save a merged copy and open it in a PDF reader. Look for missing pages, sideways scans, blank inserts, or clipped content before doing anything else.</li>
+        <li>If the file exceeds the portal's stated limit, run the copy through the PDF compressor. Select a moderate setting when available, then compare readability and resulting size with the original.</li>
+        <li>Rename the final file clearly, retain a backup, and upload only after checking the actual file shown in the portal's preview or confirmation step.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Choose the next action based on the problem</caption>
+        <thead><tr><th scope="col">What you notice</th><th scope="col">Recommended check</th><th scope="col">Avoid</th></tr></thead>
+        <tbody><tr><th scope="row">File is over the limit</th><td>Compress a copy and recheck text and signatures.</td><td>Repeated extreme compression without inspection.</td></tr><tr><th scope="row">Pages are out of order</th><td>Reorder in the merger and preview the full result.</td><td>Assuming alphabetical filenames set the page order.</td></tr><tr><th scope="row">Some text looks soft</th><td>Compare with the source and try a gentler setting.</td><td>Submitting a blurry form just because it is smaller.</td></tr><tr><th scope="row">Upload keeps failing</th><td>Check current portal limits and the exported file.</td><td>Changing the filename extension to fake conversion.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Privacy and correctness:</strong> A local browser workflow does not remove sensitive information printed on pages. Review every page before sharing. Tool output should be checked against the receiving portal's current notice, including its size and page requirements.</p>
+      <h3>Mobile troubleshooting</h3>
+      <p>If a selection disappears, check the browser's file permissions and choose the source again. When a large merge fails, work with a smaller set, verify the output, and continue only if the resulting page sequence remains clear. Do not delete the originals to free space until the final document has opened successfully. Some mobile browsers save downloads to a separate Downloads folder; locate the exported copy and confirm its timestamp so you do not upload an older version.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Should I compress before merging?</summary><p>Usually merge and verify the page order first, then compress the combined copy if the resulting file exceeds the applicable limit. If a source is unusually large, test a copy separately and confirm it remains readable.</p></details>
+        <details><summary>Will compression always make a scanned PDF smaller?</summary><p>Not always. Results depend on the source, embedded images, and compression method. Compare actual file size and page quality instead of assuming a particular reduction.</p></details>
+        <details><summary>Can I delete the source PDFs after merging?</summary><p>Keep them until you have opened the merged and compressed versions, verified every page, and received any needed portal confirmation. Preserve originals if you may need to correct or resubmit the document.</p></details>
+      </div>
+      <a class="button guide-cta" href="tools/pdf-compress.html">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="Creator &amp; YouTube">
+      <span class="guide-category">Creator &amp; YouTube</span>
+      <h2>Design YouTube thumbnails and compare A/B previews</h2>
+      <p>A thumbnail has a small space to communicate the subject of a video, so clarity matters more than decoration. A/B preview layouts help you inspect how alternate concepts appear in a feed or on a phone; they are visual review aids, not a promise that one design will get more views. Create options that accurately represent the video, remain legible at reduced size, and do not rely on misleading claims. Save a clean source file so you can revise it when the title or video changes.</p>
+      <h3>Build a readable thumbnail</h3>
+      <p>Begin with one specific idea: a person, object, result, or question central to the video. Use a sharp image with the subject separated from a simple background. Keep headline wording brief enough to read when the image is small; avoid repeating the full title. Strong contrast helps, but verify that text and focal details remain clear in both bright and dim viewing contexts. Use only images, logos, and fonts you have the right to use.</p>
+      <h3>Step-by-step design and preview</h3>
+      <ol>
+        <li>Write down the video's real promise in one sentence. Choose the most useful visual cue that supports that promise rather than a dramatic image unrelated to the content.</li>
+        <li>Create two or three distinct versions. Change one meaningful variable at a time—such as the crop, text treatment, or background—so you can explain what each option tests.</li>
+        <li>Keep the subject and key words away from edges. Make a quick reduced-size check on your phone; if the idea disappears when small, simplify the composition or increase legibility.</li>
+        <li>Open the YouTube thumbnail A/B previewer and load the candidate images. Compare the home-feed and mobile-style layouts, then check whether the title and thumbnail communicate the same topic together.</li>
+        <li>Ask a few people unfamiliar with the project what they think the video is about. Record their first interpretation, then revise any option that creates the wrong expectation.</li>
+        <li>Export in the platform's currently accepted format and dimensions. Revisit the platform's current upload guidance before publishing because specifications can change.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>A practical comparison worksheet for alternate concepts</caption>
+        <thead><tr><th scope="col">Review point</th><th scope="col">Option A</th><th scope="col">Option B</th></tr></thead>
+        <tbody><tr><th scope="row">Readable at phone size?</th><td>Note the smallest clear words.</td><td>Note the smallest clear words.</td></tr><tr><th scope="row">Matches actual video?</th><td>Write the expectation it creates.</td><td>Write the expectation it creates.</td></tr><tr><th scope="row">Visual focus</th><td>Identify the first thing noticed.</td><td>Identify the first thing noticed.</td></tr><tr><th scope="row">Distinct change tested</th><td>Describe the single main difference.</td><td>Describe the single main difference.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Interpret previews honestly:</strong> A mock feed is a design check, not a measurement of real audience response. If you run a platform experiment, use the platform's own reporting and enough context to interpret it; a preview alone cannot establish a winner or guarantee reach.</p>
+      <h3>Improve without overcomplicating</h3>
+      <p>When both options feel crowded, remove a label before shrinking every element. When the face or product blends into the background, adjust the crop or use a clean separation rather than stacking effects. Keep colors and typography consistent enough that returning viewers recognize your channel, but do not force a template onto topics that need a different visual. Check rights, spelling, and accuracy before export, and make sure any text remains true after the video is watched.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Does the previewer tell me which thumbnail will get more clicks?</summary><p>No. It shows candidate images in simulated layouts so you can inspect scale and readability. Audience behavior depends on many factors and must be measured using appropriate platform data.</p></details>
+        <details><summary>Should the thumbnail repeat the video title word for word?</summary><p>Not necessarily. A short complementary phrase or visual can add context, while repeating the whole title may waste space. Together they should still describe the real video accurately.</p></details>
+        <details><summary>How many differences should I test at once?</summary><p>For a useful visual comparison, make the concepts meaningfully different but keep track of the main change. If many elements change simultaneously, it becomes harder to learn what affected a real-world result.</p></details>
+      </div>
+      <a class="button guide-cta" href="index.html?tool=youtube-ab-preview">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="Image Editing">
+      <span class="guide-category">Image Editing</span>
+      <h2>Remove an image background in your browser</h2>
+      <p>Removing a background can prepare a product cutout, profile graphic, or presentation asset, but the result is an edit rather than a factual record of the original scene. Hair, transparent objects, shadows, and similar colors at an object's edge can be difficult to separate. Keep the source image, review the mask closely, and choose a background that suits the intended use. A browser tool may process locally or may use a service; read the tool's privacy information before selecting sensitive material.</p>
+      <h3>Choose a source that is easy to separate</h3>
+      <p>Use a well-lit image where the main subject contrasts with its background. Leave breathing room around the outline and avoid motion blur. For catalog photos, photograph the object against a simple surface with even light. For people, avoid complex strands blending into a similarly colored wall. A larger original gives you room to crop later, but do not expect an edit to restore details that the camera never captured.</p>
+      <h3>Step-by-step removal and inspection</h3>
+      <ol>
+        <li>Decide where the result will be used. Note whether it needs a transparent PNG, a solid background, or a particular canvas size, and check the destination's current upload guidance.</li>
+        <li>Open the background remover and select a copy of the image. Wait for processing to finish; avoid closing or refreshing the tab while the preview is being created.</li>
+        <li>Inspect the whole outline at a useful zoom. Check hair, fingers, glasses, thin handles, soft fabric, and holes between limbs or product parts, where automatic masks commonly need attention.</li>
+        <li>If editing controls are available, restore missing subject areas and erase leftover background carefully. Work in small strokes around fine edges and compare against a contrasting preview background.</li>
+        <li>Choose a transparent or replacement background appropriate to the design. Avoid placing a cutout over a color that hides a rough halo or makes the image difficult to read.</li>
+        <li>Export the result, reopen it in a viewer that displays transparency correctly, and check the edges at both actual size and at the size it will appear in the final layout.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Visual clues that suggest more edge review is needed</caption>
+        <thead><tr><th scope="col">Artifact</th><th scope="col">Likely area to inspect</th><th scope="col">Careful adjustment</th></tr></thead>
+        <tbody><tr><th scope="row">Bright or dark halo</th><td>High-contrast outer edge</td><td>Refine the mask and test on another background.</td></tr><tr><th scope="row">Missing fine strands</th><td>Hair, fur, or mesh</td><td>Use a source with more contrast or a finer edge tool.</td></tr><tr><th scope="row">Background fragments</th><td>Spaces inside and around subject</td><td>Erase stray regions without cutting into the subject.</td></tr><tr><th scope="row">Jagged silhouette</th><td>Low-resolution or blurred areas</td><td>Start from a clearer image; avoid excessive sharpening.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Use responsibly:</strong> Removing a background does not verify who or what is pictured. Do not present an edited cutout as an untouched documentary image. Check current usage rights, consent, and any destination requirements before publishing.</p>
+      <h3>Make the export fit its purpose</h3>
+      <p>Transparent edges can look different against white, dark, and colored surfaces, so preview the file in the actual design when possible. A checkerboard in an editor indicates transparency, not a pattern that will necessarily export. Avoid repeatedly saving a transparent image as JPEG because JPEG does not preserve transparency; select an appropriate supported format instead. Keep dimensions reasonable for the destination and preserve an editable source if the image may need future revisions.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Why does the cutout have a white box around it?</summary><p>The chosen format or viewer may not preserve or display transparency. Re-export in a transparency-capable format when supported and open it in a viewer that shows transparent areas clearly.</p></details>
+        <details><summary>Can automatic removal handle hair or glass perfectly?</summary><p>No automatic result is guaranteed. Fine strands and translucent objects are challenging; inspect the boundary and use a clearer source or manual refinement when the tool provides it.</p></details>
+        <details><summary>Is every browser background remover private?</summary><p>No. Processing varies by tool. Check its privacy information and avoid selecting sensitive images unless you understand how the file is handled.</p></details>
+      </div>
+      <a class="button guide-cta" href="tools/background-remover/index.html">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="Govt Exams">
+      <span class="guide-category">Govt Exams</span>
+      <h2>Check age eligibility for a government exam carefully</h2>
+      <p>An age calculator can help you check arithmetic against an exam's stated cutoff date, but it cannot decide whether you satisfy every eligibility rule. Recruitment notices can define age limits, relaxations, reference dates, and acceptable evidence differently. The controlling document is the current official notification and any later corrigendum. Do not rely on a remembered age limit, a forum post, or a result from a generic calculator when making an application decision.</p>
+      <h3>Collect the rules before entering dates</h3>
+      <p>Find the exact post and recruitment cycle in the official notice. Look for the minimum and maximum age, the date on which age is calculated, any category-specific relaxation wording, and what proof is accepted. Read definitions and footnotes as well as summary tables. If a rule refers to a date range or a particular qualifying event, preserve that text for your own check. When wording is unclear, contact the recruiting authority through its published channel rather than guessing.</p>
+      <h3>Step-by-step age cross-check</h3>
+      <ol>
+        <li>Confirm that you have the current notice for the correct post, examination year, and application window. Check for amendments and ensure you are not using a previous cycle's document.</li>
+        <li>Write down your date of birth exactly as it appears on the identity or school record accepted by the notice. Avoid transposing day and month when entering the date.</li>
+        <li>Identify the notice's age-calculation date and the general age band. Do not substitute today's date or the last date for applications unless the notice explicitly says so.</li>
+        <li>Read whether a claimed relaxation applies to your category and whether it is combined with or separate from another concession. Note required certificates and validity dates.</li>
+        <li>Use the exam age tool to calculate age on the stated cutoff date, then independently compare the result with your written notes and the notice's wording.</li>
+        <li>Check related conditions such as education, nationality, experience, attempt limits, or document format separately. Save a copy of the notice and relevant proof for your records.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Separate the calculation from the eligibility decision</caption>
+        <thead><tr><th scope="col">Question</th><th scope="col">Evidence to consult</th><th scope="col">Calculator role</th></tr></thead>
+        <tbody><tr><th scope="row">Age on which date?</th><td>Cutoff-date clause in current notice</td><td>Calculates age on the entered date.</td></tr><tr><th scope="row">Which age band?</th><td>Post-specific eligibility section</td><td>Does not choose the correct post rule.</td></tr><tr><th scope="row">Does relaxation apply?</th><td>Category clause and valid certificate rules</td><td>Cannot validate a person's documents.</td></tr><tr><th scope="row">Am I fully eligible?</th><td>All conditions and official clarification</td><td>Provides arithmetic support only.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Important:</strong> Eligibility dates and relaxations vary by official notification and may be updated by corrigendum. Tool output is an arithmetic aid; check it against the current notice and seek official clarification where the text is ambiguous. Never treat a green result or a rounded age as an official decision.</p>
+      <h3>Avoid common date mistakes</h3>
+      <p>Age expressed in completed years can differ from a simple subtraction of birth year from cutoff year; month and day matter. Leap-day birthdays and boundary dates deserve an additional manual check. Enter dates in the tool's displayed format and verify the interpreted values before trusting the calculation. If the tool only accepts a limited date range or cannot represent a special rule, use an independent calendar calculation and ask the recruiting authority. Keep proof documents consistent with the details in the application, and correct discrepancies before submitting where the process permits.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Does the calculator confirm that I can apply?</summary><p>No. It checks age arithmetic for entered dates. The recruiting authority decides eligibility using the complete notice, applicable relaxations, documents, and other conditions.</p></details>
+        <details><summary>Which date should I enter as the cutoff?</summary><p>Use only the reference date stated in the current official notification for that post. If an amendment changes it, follow the applicable updated notice and retain a copy.</p></details>
+        <details><summary>Can I add two category relaxations together?</summary><p>Do not assume that concessions can be combined. Read the notification's exact rules and ask the authority if the wording does not clearly cover your circumstances.</p></details>
+      </div>
+      <a class="button guide-cta" href="index.html?tool=exam-age">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="PDF &amp; Docs">
+      <span class="guide-category">PDF &amp; Docs</span>
+      <h2>Scan paper documents to a clear PDF</h2>
+      <p>A phone camera can create a useful digital copy of a receipt, form, or study handout when you capture the page evenly and review the result. A PDF made from a scan is usually an image of the page, not searchable text; OCR is a separate step. Before scanning identity or financial documents, consider where the file will be stored and who can access the device. Follow the receiving organization's instructions for page size, color, naming, and file limits rather than assuming every scan should use the same settings.</p>
+      <h3>Set up the page and camera</h3>
+      <p>Place one page on a flat, contrasting surface in bright, even light. Smooth folds when possible and keep fingers, glare, and shadows away from printed details. Hold the camera parallel to the page to reduce keystone distortion. A scanning app or image-to-PDF tool can crop and arrange images, but it cannot reliably restore text hidden by glare or a page cut off at capture time. Take a fresh image when key details are unclear.</p>
+      <h3>Step-by-step scanning workflow</h3>
+      <ol>
+        <li>Check the destination's current instructions for accepted format, maximum file size, page orientation, color or grayscale requirements, and page-order expectations.</li>
+        <li>Capture each page separately in focus. Include all four corners where possible, leave a small border, and check that stamps, signatures, and faint print are visible in the original image.</li>
+        <li>Open the image-to-PDF or scanner tool and add the pages in order. Crop borders conservatively; keep page numbers and marginal notes that are part of the record.</li>
+        <li>Rotate pages upright and use a consistent orientation. If pages have different sizes, avoid forcing them into a crop that cuts content or makes a form difficult to read.</li>
+        <li>Export a PDF, then open it in a reader. Review every page at fit-to-width and at a closer zoom, checking corners, page order, color, and legibility.</li>
+        <li>Rename the verified file descriptively, store it in an appropriate location, and upload the correct copy. Keep the paper original and source images until the recipient confirms the submission is complete.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Capture choices and their trade-offs</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col">Useful when</th><th scope="col">Review carefully</th></tr></thead>
+        <tbody><tr><th scope="row">Color</th><td>Colored marks or stamps carry meaning.</td><td>Large images can increase file size.</td></tr><tr><th scope="row">Grayscale</th><td>Text is primary and color is unnecessary.</td><td>Confirm faint writing remains visible.</td></tr><tr><th scope="row">Auto crop</th><td>Page edges contrast clearly with background.</td><td>Check that no corner or marginal note is clipped.</td></tr><tr><th scope="row">Multiple pages</th><td>Several related sheets form one document.</td><td>Confirm sequence and page count before sharing.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Check before submitting:</strong> Document requirements vary by recipient and official notice. Check the scanned PDF's actual page count, size, readability, and format against the current instructions. A successful export alone does not mean the scan will be accepted.</p>
+      <h3>Protect quality and privacy</h3>
+      <p>When a page looks washed out, adjust lighting or retake it instead of relying on aggressive contrast processing that could erase light marks. If the PDF is too large, reduce image resolution only enough to meet the stated limit and inspect fine print again. Keep one unmodified source copy if the document's appearance could matter later. Avoid shared-device downloads for sensitive records, and clear files only after checking where the final copy was saved and that no unwanted duplicate remains in a public folder.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Will scanning automatically make the PDF searchable?</summary><p>Usually a camera scan creates page images. Searchable text requires OCR, which should be checked against the visible source because recognition can misread names, numbers, and symbols.</p></details>
+        <details><summary>What should I do if a page looks blurry?</summary><p>Retake the page with steady focus, even light, and the camera parallel to the paper. Do not assume sharpening can recover details absent from the source image.</p></details>
+        <details><summary>Should all documents be scanned in color?</summary><p>Follow the recipient's instructions. Color can preserve stamps and marks, while grayscale may be adequate for plain text and smaller in size; inspect the final copy either way.</p></details>
+      </div>
+      <a class="button guide-cta" href="tools/image-to-pdf/index.html">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="PDF &amp; Docs">
+      <span class="guide-category">PDF &amp; Docs</span>
+      <h2>Extract text from a scan with OCR and verify it</h2>
+      <p>Optical character recognition (OCR) converts shapes in a scanned page or photograph into editable or searchable text. It can speed up finding a clause, copying a reference number, or drafting notes, but recognition is probabilistic: similar-looking letters, punctuation, tables, and low-quality scans can be misread. Never treat extracted text as a verified copy of a legal, financial, medical, or exam document. Keep the scan beside the result and compare important content manually.</p>
+      <h3>Prepare the document for recognition</h3>
+      <p>Start with a straight, in-focus page at a readable scale. Crop empty borders, rotate the text upright, and avoid shadows across lines. Printed text generally fares better than handwriting, decorative type, or a page with low contrast. If a PDF already contains a text layer, selecting and copying text may be more accurate than OCR, though the layer itself can still contain errors. Use the original scan wherever exact wording matters.</p>
+      <h3>Step-by-step OCR workflow</h3>
+      <ol>
+        <li>Choose a tool suited to the file, such as a PDF OCR text extractor for a document or an image OCR workflow for a photograph. Check privacy information before selecting sensitive pages.</li>
+        <li>Upload or select the source and choose the correct language when the tool offers language settings. Mixed-language pages, names, and scripts may require extra review.</li>
+        <li>Run recognition and wait for completion. If the output is unexpectedly short or garbled, improve the source image, split a complex multi-column page, or try a clearer scan rather than accepting the first result.</li>
+        <li>Compare the extracted text with the original line by line. Prioritize names, dates, amounts, identification numbers, negations, decimal points, and references because one character can change meaning.</li>
+        <li>Check reading order in columns, tables, headers, footnotes, and forms. OCR may join unrelated columns or place captions in the middle of a paragraph.</li>
+        <li>Save or copy the text only after checking it. Preserve the source file, label the extracted version as OCR text, and correct errors against the scan rather than guessing from context.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Frequent recognition errors to check explicitly</caption>
+        <thead><tr><th scope="col">Source detail</th><th scope="col">Possible confusion</th><th scope="col">Verification method</th></tr></thead>
+        <tbody><tr><th scope="row">Small print</th><td>Missing or substituted characters</td><td>Zoom the original and compare each word.</td></tr><tr><th scope="row">Numbers</th><td>0/O, 1/I, decimal or comma errors</td><td>Check digit by digit against the scan.</td></tr><tr><th scope="row">Columns</th><td>Lines read in the wrong order</td><td>Compare headings and row relationships.</td></tr><tr><th scope="row">Faint marks</th><td>Lost punctuation or strokes</td><td>Retake the page with improved lighting.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Accuracy note:</strong> OCR output is a draft transcription, not authoritative evidence. Check tool output against the current original document and any applicable official notice before relying on dates, values, eligibility rules, or quoted instructions.</p>
+      <h3>Handle sensitive and structured material with care</h3>
+      <p>For forms, align values with their labels and confirm that no field shifted into the wrong column. A searchable PDF can improve navigation without changing the need to inspect each page. If the tool provides confidence indicators, use them as a pointer for review, not as proof that the remaining text is correct. Avoid pasting unverified OCR into an application or public post. Where privacy is important, use a workflow whose handling you understand and remove temporary copies from shared devices after verifying the saved result.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Can OCR guarantee an exact transcription?</summary><p>No. Image quality, fonts, language, layout, and handwriting affect recognition. Compare every important passage with the original, especially numbers, names, dates, and legal or eligibility wording.</p></details>
+        <details><summary>Why is the text order strange in a multi-column page?</summary><p>OCR may follow visual blocks in an unexpected order. Compare headings and paragraph sequence with the scan; splitting a page into logical regions may help if the workflow allows it.</p></details>
+        <details><summary>Does searchable text replace the scanned original?</summary><p>No. Keep the scan as the visual reference. A text layer can help with searching, but it may contain omissions or substitutions that are not obvious without comparison.</p></details>
+      </div>
+      <a class="button guide-cta" href="tools/pdf-ocr.html">Try This Tool Now →</a>
+    </article>
+
+    <article class="guide-article" data-category="Creator &amp; YouTube">
+      <span class="guide-category">Creator &amp; YouTube</span>
+      <h2>Create a polished mockup studio preview</h2>
+      <p>A mockup places a design, screenshot, or app screen into a presentation scene so a viewer can imagine how it might appear on a device or in a product context. It is a communication aid, not evidence that a prototype is a released product or that a user interface has been tested. A useful mockup makes the design easy to evaluate without distracting from the content. Start with a clear objective—portfolio image, pitch slide, store concept, or social post—then choose a scene that supports it.</p>
+      <h3>Prepare a clean design asset</h3>
+      <p>Use a screenshot with readable text and remove information that should not be shown publicly, such as real customer names, email addresses, or account details. Check that the design fits the screen ratio you plan to use. If the screen has empty space, improve the source layout before adding effects to the mockup. Use your own artwork or assets you are licensed to display. Decide whether the result should look like a neutral product preview or an expressive campaign visual.</p>
+      <h3>Step-by-step composition</h3>
+      <ol>
+        <li>Write a one-line brief describing the audience and purpose. Pick a device or canvas shape that matches the real context instead of choosing a dramatic frame at random.</li>
+        <li>Open the mockup studio and select a starting scene or prompt. Treat automatic suggestions as a starting point; review the device, background, and composition before adding the screenshot.</li>
+        <li>Import the design asset and position it inside the screen area. Preserve the original proportions and inspect the edges for cropping, perspective distortion, or hidden interface controls.</li>
+        <li>Choose a background with enough contrast to separate the device without competing with its content. Use shadows sparingly so they clarify depth rather than making the design look detached.</li>
+        <li>Review the preview at the intended display size. Check small text, focal point, margins, and whether the viewer can distinguish the mockup from a real product photograph.</li>
+        <li>Export a copy at the dimensions needed for the destination, then reopen it and inspect the final file. Label conceptual work as a mockup when context could otherwise imply a released product.</li>
+      </ol>
+      <div class="guide-table-wrap"><table class="guide-table">
+        <caption>Match the mockup treatment to the communication goal</caption>
+        <thead><tr><th scope="col">Use case</th><th scope="col">Helpful emphasis</th><th scope="col">Common distraction</th></tr></thead>
+        <tbody><tr><th scope="row">Portfolio case study</th><td>Readable interface and restrained scene</td><td>Props that compete with the design.</td></tr><tr><th scope="row">Concept pitch</th><td>Clear device context and labeled concept</td><td>Implying a prototype is already launched.</td></tr><tr><th scope="row">Social preview</th><td>Simple focal point and safe margins</td><td>Text too small at feed size.</td></tr><tr><th scope="row">Store listing draft</th><td>Consistent framing and honest interface</td><td>Unverified feature claims or fake reviews.</td></tr></tbody>
+      </table></div>
+      <p class="guide-note"><strong>Be transparent:</strong> A rendered mockup is a visual presentation, not a verified device screenshot or product claim. Clearly identify concepts and prototypes where viewers could otherwise mistake them for a released interface.</p>
+      <h3>Refine and export thoughtfully</h3>
+      <p>When a screen appears too small, simplify the composition or choose a closer crop before enlarging text unnaturally. If the frame is at an angle, confirm that important labels remain readable and not warped. Preview on the target device because a desktop canvas can hide issues that emerge in a narrow social feed. Export only the size you need, keep an editable working version, and check the final image for clipped edges or unintended overlays. Revisit any generated wording to make sure it does not invent functionality or endorsements.</p>
+      <h3>FAQ</h3>
+      <div class="guide-faq">
+        <details><summary>Does a mockup prove that an app works on that device?</summary><p>No. It is a composed visual preview and does not demonstrate functionality, compatibility, or testing. Use genuine test captures and clearly identify illustrative mockups.</p></details>
+        <details><summary>Can I place a client screen into a public mockup?</summary><p>Only when you have permission and have handled confidential or personal information appropriately. Confirm usage rights and remove private data before exporting or sharing.</p></details>
+        <details><summary>How can I keep a mockup readable on mobile?</summary><p>Preview at the final display size, reduce competing decoration, keep the focal screen large enough, and check small labels and margins on an actual narrow viewport.</p></details>
+      </div>
+      <a class="button guide-cta" href="index.html?tool=mockup-studio">Try This Tool Now →</a>
+    </article>
+
+    <p class="guide-empty" id="guide-empty" hidden>No guides match that search. Try another word or choose a different category.</p>
+  </main>
+  <footer class="site-footer">StudioBox · <a href="index.html">Home</a> · <a href="tools/index.html">All tools</a> · <a href="privacy-policy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a> · <a href="about.html">About</a></footer>
+  <script>
+    (function () {
+      var search = document.getElementById("guide-search");
+      var filters = Array.prototype.slice.call(document.querySelectorAll(".guide-filter"));
+      var articles = Array.prototype.slice.call(document.querySelectorAll(".guide-article"));
+      var results = document.getElementById("guide-results");
+      var empty = document.getElementById("guide-empty");
+      var activeCategory = "all";
+
+      function updateGuides() {
+        var query = search.value.trim().toLocaleLowerCase();
+        var shown = 0;
+        articles.forEach(function (article) {
+          var categoryMatches = activeCategory === "all" || article.getAttribute("data-category") === activeCategory;
+          var textMatches = !query || article.textContent.toLocaleLowerCase().indexOf(query) !== -1;
+          var visible = categoryMatches && textMatches;
+          article.hidden = !visible;
+          if (visible) shown += 1;
+        });
+        results.textContent = shown === 1 ? "Showing 1 guide." : "Showing " + shown + " of " + articles.length + " guides.";
+        empty.hidden = shown !== 0;
+      }
+
+      filters.forEach(function (filter) {
+        filter.addEventListener("click", function () {
+          activeCategory = filter.getAttribute("data-category");
+          filters.forEach(function (button) {
+            button.setAttribute("aria-pressed", button === filter ? "true" : "false");
+          });
+          updateGuides();
+        });
+      });
+      search.addEventListener("input", updateGuides);
+    }());
+  </script>
+</body>
+</html>

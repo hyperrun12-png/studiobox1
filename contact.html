@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact StudioBox for help with free online tools, account access, or feedback.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudioBox">
+  <meta property="og:title" content="Contact Us | StudioBox">
+  <meta property="og:description" content="Contact StudioBox for help with free online tools, account access, or feedback.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f4f7f2">
+  <title>Contact Us | StudioBox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tool-pages.css">
+  <style>
+    .contact-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 20px; align-items: start; }
+    .contact-form { display: grid; gap: 14px; }
+    .contact-form .field { margin: 0; }
+    .contact-toast { min-height: 1.5em; margin: 0; color: #047857; font-weight: 600; }
+    .contact-toast.error { color: #b91c1c; }
+    .contact-form button:disabled { opacity: .65; cursor: wait; }
+    @media (max-width: 700px) { .contact-grid { grid-template-columns: 1fr; } }
+  </style>
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contact Us | StudioBox">
+  <meta name="twitter:description" content="Contact StudioBox for help with free online tools, account access, or feedback.">
+  <script src="site-config.js" defer></script>
+  <script src="ads.js" defer></script>
+  <script src="seo.js" defer></script>
+  <link rel="canonical" href="https://studiobox.in/contact.html">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>StudioBox</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="tools/index.html">All tools</a>
+      <a href="about.html">About</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </nav>
+  </header>
+  <main class="content">
+    <span class="eyebrow">We'd love to hear from you</span>
+    <h1>Contact Us</h1>
+    <p class="intro">Questions about a free tool, account access, or a suggestion for StudioBox? Reach out using one of the details below.</p>
+    <div class="contact-grid">
+      <section class="panel" aria-labelledby="contactDetailsTitle">
+        <h2 id="contactDetailsTitle">Other ways to reach us</h2>
+        <ul class="contact-list">
+          <li class="contact-item"><span>Email</span><a href="mailto:anuragtiwari0208@gmail.com">anuragtiwari0208@gmail.com</a></li>
+          <li class="contact-item"><span>Phone</span><a href="tel:+919628746179">+91 96287 46179</a></li>
+          <li class="contact-item"><span>WhatsApp</span><a href="https://wa.me/919628746179" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+        </ul>
+      </section>
+      <section class="panel" aria-labelledby="contactFormTitle">
+        <h2 id="contactFormTitle">Send us a message</h2>
+        <form id="contactForm" class="contact-form">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <div class="field"><label for="contactName">Full Name</label><input class="input" id="contactName" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+          <div class="field"><label for="contactEmail">Email Address</label><input class="input" id="contactEmail" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          <div class="field"><label for="contactSubject">Subject / Issue Type</label>
+            <select class="input" id="contactSubject" name="subject" required>
+              <option value="">Choose a topic</option>
+              <option>General Inquiry</option>
+              <option>Bug Report</option>
+              <option>Tool Request</option>
+              <option>Account/Pro Support</option>
+            </select>
+          </div>
+          <div class="field"><label for="contactMessage">Message</label><textarea class="textarea" id="contactMessage" name="message" rows="6" maxlength="5000" required></textarea></div>
+          <button class="btn-primary" type="submit">Send Message</button>
+          <p id="contactFormStatus" class="contact-toast" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><a href="about.html">About</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="tools/index.html">All tools</a> · <a href="contact.html">Contact</a></footer>
+  <script>
+    (() => {
+      const form = document.getElementById('contactForm');
+      const status = document.getElementById('contactFormStatus');
+      const button = form.querySelector('button[type="submit"]');
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        status.classList.remove('error');
+        if (!form.reportValidity()) return;
+        const accessKey = form.elements.access_key.value.trim();
+        if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          status.textContent = 'The contact form is not configured yet. Please use the email or phone details instead.';
+          status.classList.add('error');
+          return;
+        }
+        button.disabled = true;
+        button.textContent = 'Sending…';
+        status.textContent = 'Sending your message…';
+        try {
+          const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(form)))
+          });
+          const result = await response.json();
+          if (!response.ok || result.success !== true) throw new Error(result.message || 'The message could not be sent.');
+          form.reset();
+          status.textContent = 'Thank you! Your message has been sent.';
+        } catch (error) {
+          console.error('StudioBox contact form submission failed.', error);
+          status.textContent = error.message || 'Could not send your message. Please try again or email us directly.';
+          status.classList.add('error');
+        } finally {
+          button.disabled = false;
+          button.textContent = 'Send Message';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
